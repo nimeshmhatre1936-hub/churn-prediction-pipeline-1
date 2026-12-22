@@ -1,0 +1,6 @@
+{
+  "name": "ChurnLens ML Pipeline",
+  "description": "End-to-end supervised customer churn prediction pipeline with data preprocessing, feature engineering, cross-validated model tuning, business impact evaluation, live REST API, and FastAPI source bundle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
